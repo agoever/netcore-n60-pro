@@ -70,9 +70,9 @@ cp -rf kenzok8_package/aliyundrive-webdav package/aliyundrive-webdav
 rm -rf kenzok8_package
 
 git clone https://github.com/agoever/luci-app-onliner.git package/luci-app-onliner
-git clone https://github.com/cheery-wen/luci-app-timecontrol package/luci-app-timecontrol
+# git clone https://github.com/cheery-wen/luci-app-timecontrol package/luci-app-timecontrol 界面不太好
 # luci-app-timecontrol-3.git 目前还比较好用的
-# git clone https://github.com/modelsun/luci-app-timecontrol-3.git package/luci-app-timecontrol
+git clone https://github.com/modelsun/luci-app-timecontrol-3.git package/luci-app-timecontrol
 # git clone https://github.com/mayipashu/luci-app-timecontrol package/luci-app-timecontrol
 # git clone -b good https://github.com/modelsun/luci-app-timecontrol.git package/luci-app-timecontrol
 # git clone https://github.com/brvphoenix/luci-app-wrtbwmon package/luci-app-wrtbwmon
